@@ -1,4 +1,3 @@
-# Custom worklog
 Added the ability to create a custom worklog.
 The worklog day item now has a context menu (⁝). In the drop-down list you can select "Add custom worklog". A pop-up window will appear with a preset date and time that corresponds to the start of the working day.
 
