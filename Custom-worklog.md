@@ -1,4 +1,5 @@
-Added the ability to create a custom worklog.
+**Added the ability to create a custom worklog.**
+
 The worklog day item now has a context menu (**⁝**). 
 
 ![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/47382ac5-b78e-4aa5-8b38-0a7dbf017481)
