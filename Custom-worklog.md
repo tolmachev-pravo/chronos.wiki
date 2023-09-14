@@ -1,5 +1,9 @@
 Added the ability to create a custom worklog.
-The worklog day item now has a context menu (**⁝**). In the drop-down list you can select "**Add custom worklog**". A pop-up window will appear with a preset date and time that corresponds to the start of the working day.
+The worklog day item now has a context menu (**⁝**). 
+
+![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/47382ac5-b78e-4aa5-8b38-0a7dbf017481)
+
+In the drop-down list you can select "**Add custom worklog**". A pop-up window will appear with a preset date and time that corresponds to the start of the working day.
 
 ![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/008ccca4-41f6-40c7-9aa2-332052190a0f)
 
