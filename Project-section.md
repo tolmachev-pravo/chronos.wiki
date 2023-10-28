@@ -4,7 +4,7 @@ Support for a New "Project" Section Added to the Application
 
 We are excited to announce the addition of a new "Project" section to our application, where we will be publishing information about the app's project. The main purpose of this section is to notify users about the publication of articles regarding new functionality in the system, as well as provide descriptions of the current features available. These articles will be published on our Wiki on Github. This approach offers several advantages. Firstly, it provides a ready-made solution with a text editor and support for attachments, which currently fully meets the required functionality.
 
-![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/3b11c5b6-d9b6-49ee-aa6e-98bec6fb7c28)
+![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/d3d4e1b2-9525-4cf1-9fce-21f775fa0823)
 
 ### Database
 
