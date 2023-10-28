@@ -12,7 +12,18 @@ As a side effect of this solution, our application now also supports a SQLite da
 
 ![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/2afc1326-81eb-4d2a-bbd0-bb98c4c1660e)
 
-However, it is important to note that our application has no intention of storing any sensitive data in the future. We prioritize the security and privacy of our users' information.
+However, it is important to note that our application has no intention of storing any sensitive data in the future.
+
+### UI
+In addition to this, some cosmetic changes have been made to the interface of the Worklogs section and the top panel of elements.
+
+![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/9eafcbcf-4f15-435e-bbbb-8fa2f8ed11b1)
+
+1. Cosmetic Changes: The interface and top panel elements have undergone a visual makeover, resulting in a more streamlined and user-friendly design.
+1. Revamped Theme Switching: Switching between light and dark themes is now easier with a single compact icon, providing a seamless transition and customization options.
+1. Improved Menu Placement: The menu icon for each row in the main table has been relocated to the left side, ensuring a more intuitive and organized interface.
+1. Enhanced Chip Element Display: The display of Chip elements in the day element has been improved. Users can now see the number of unlogged items next to the day, reducing the need for additional clicks or searches.
+1. Coloring and Smoothing Enhancements: Elements in the interface have been refined with improved coloring and smoothing techniques, resulting in a more visually appealing and polished appearance.
 
 We are excited about these new developments and look forward to providing you with more updates and improvements to our application. Stay tuned for more exciting news in the "Project" section!
 
