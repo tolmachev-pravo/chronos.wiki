@@ -17,6 +17,10 @@ However, it is important to note that our application has no intention of storin
 ### UI
 In addition to this, some cosmetic changes have been made to the interface of the Worklogs section and the top panel of elements.
 
+_**Before**_
+![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/9290311b-a137-4f25-82f9-210c560917e5)
+
+_**After**_
 ![image](https://github.com/tolmachev-pravo/pet-jira-workflow/assets/62241382/9eafcbcf-4f15-435e-bbbb-8fa2f8ed11b1)
 
 1. Cosmetic Changes: The interface and top panel elements have undergone a visual makeover, resulting in a more streamlined and user-friendly design.
