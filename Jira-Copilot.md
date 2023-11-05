@@ -13,16 +13,16 @@ To use Jira Copilot, you need to have a Jira account. Once you have an account, 
 
 1. Clone the repository to your local machine.
 2. Configure the application settings in the appsettings.json file:
-* Set the Jira URL.
-* Specify the list of cached issues (optional).
-* Configure the Serilog settings (optional).
+    * Set the Jira URL.
+    * Specify the list of cached issues (optional).
+    * Configure the Serilog settings (optional).
 3. Build and run the application.
 4. Customize your profile settings:
-* Set the date range for searching issues to calculate worklogs.
-* Specify your daily working start and end time.
-* Define the issue status for when you start working on it.
-* Set the default time for logging worklogs through comments.
-* Specify the average lunch break duration.
+    * Set the date range for searching issues to calculate worklogs.
+    * Specify your daily working start and end time.
+    * Define the issue status for when you start working on it.
+    * Set the default time for logging worklogs through comments.
+    * Specify the average lunch break duration.
 
 
 # Worklog Suggestions
